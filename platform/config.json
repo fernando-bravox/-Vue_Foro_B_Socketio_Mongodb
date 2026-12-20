@@ -2,7 +2,8 @@
   "id": "forum",
   "port": 4110,
   "keys": [
-    "portfolio.forum.v2"
+    "portfolio.forum.v2",
+    "sections"
   ],
   "cover": "../showcase/preview.jpg",
   "app": "../showcase/index.html"

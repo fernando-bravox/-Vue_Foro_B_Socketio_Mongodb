@@ -6,6 +6,16 @@ Create, edit and delete your own topics. Filter discussions by category, vote an
 
 ![ForumApp web interface](showcase/preview.jpg)
 
+## Workspace navigation
+
+**Overview** · Discussions · Top threads · Reading notes · Events · Community report
+
+**Resumen** · Debates · Destacados · Notas de lectura · Eventos · Comunidad
+
+Open a report row to schedule a follow-up. Search and filter the report before exporting CSV. The calendar and reading notes records are saved with the active account and workspace. Guest changes last only for the current visit.
+
+Entra desde el portafolio o usa el servidor SQLite para ver las seis secciones. El archivo HTML sin sesión mantiene la vista principal.
+
 ## Run ForumApp with accounts and SQLite
 
 [Download this repository as a ZIP](https://github.com/fernando-bravox/-Vue_Foro_B_Socketio_Mongodb/archive/refs/heads/main.zip). Extract it, open a terminal at the repository root and use Node.js 24. This edition uses built-in Node modules and the bundled browser client.
