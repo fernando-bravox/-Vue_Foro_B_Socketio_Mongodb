@@ -1,0 +1,9 @@
+{
+  "id": "forum",
+  "port": 4110,
+  "keys": [
+    "portfolio.forum.v2"
+  ],
+  "cover": "../showcase/preview.jpg",
+  "app": "../showcase/index.html"
+}
